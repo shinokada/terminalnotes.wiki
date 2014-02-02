@@ -1,1 +1,1 @@
-Welcome to the terminalnotes wiki!
+My personal terminal notes.
