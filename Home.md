@@ -13,6 +13,7 @@
 0. [[Pandoc|4.2.-Pandoc]]
 0. [[Tips|4.3.-Tips]]
 0. [[Search_and_replace_in_directory|4.4.-Search_and_replace_in_directory]]
+0. [[Kill a process|4.5.-Kill-a-process]]
 
 ### [[☰|5.-Sphinx.md]] 5. Sphinx.md
 0. [[Workflow|5.1.-Workflow]]
