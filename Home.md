@@ -4,6 +4,8 @@
 
 ### [[☰|2.-Plugins.md]] 2. Plugins.md
 0. [[mutt|2.1.-mutt]]
+0. [[cmatrix|2.2.-cmatrix]]
+0. [[midnight commander|2.3.-midnight-commander]]
 
 ### [[☰|3.-Getting-Around.md]] 3. Getting-Around.md
 0. [[Typing|3.1.-Typing]]
@@ -17,3 +19,8 @@
 
 ### [[☰|5.-Sphinx.md]] 5. Sphinx.md
 0. [[Workflow|5.1.-Workflow]]
+
+### [[☰|6.-Apps.md]] 6. Apps.md
+0. [[Lynx|6.1.-Lynx]]
+0. [[Mutt|6.2.-Mutt]]
+0. [[SCIM|6.3.-SCIM]]
