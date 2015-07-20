@@ -1,6 +1,7 @@
 
-### [[☰|1.-Cursor.md]] 1. Cursor.md
-0. [[Move cursor|1.1.-Move-cursor]]
+### [[☰|1.-Input.md]] 1. Input.md
+0. [[Bash Editing Mode|1.1.-Bash-Editing-Mode]]
+0. [[Move cursor|1.2.-Move-cursor]]
 
 ### [[☰|2.-Plugins.md]] 2. Plugins.md
 0. [[mutt|2.1.-mutt]]
@@ -24,3 +25,7 @@
 0. [[Lynx|6.1.-Lynx]]
 0. [[Mutt|6.2.-Mutt]]
 0. [[SCIM|6.3.-SCIM]]
+
+### [[☰|7.-Files.md]] 7. Files.md
+0. [[/Users/sokada/Documents/Repositories/terminalnotes.wiki/7. Files/bash emacs editing mode cheat sheet.pdf|/Users/sokada/Documents/Repositories/terminalnotes.wiki/7.-Files/bash-emacs-editing-mode-cheat-sheet.pdf]]
+0. [[/Users/sokada/Documents/Repositories/terminalnotes.wiki/7. Files/bash vi editing mode cheat sheet.pdf|/Users/sokada/Documents/Repositories/terminalnotes.wiki/7.-Files/bash-vi-editing-mode-cheat-sheet.pdf]]
