@@ -26,3 +26,7 @@
 0. [[Lynx|6.1.-Lynx]]
 0. [[Mutt|6.2.-Mutt]]
 0. [[SCIM|6.3.-SCIM]]
+
+### [[☰|7.-Funny-Commands.md]] 7. Funny-Commands.md
+0. [[Cmatrix|7.1.-Cmatrix]]
+0. [[asciiview|7.2.-asciiview]]
