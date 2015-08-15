@@ -31,3 +31,6 @@
 0. [[Cmatrix|7.1.-Cmatrix]]
 0. [[asciiview|7.2.-asciiview]]
 0. [[espeak|7.3.-espeak]]
+
+### [[☰|8.-Help.md]] 8. Help.md
+0. [[helphelp|8.1.-helphelp]]
