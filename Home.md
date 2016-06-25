@@ -22,7 +22,8 @@
 0. [[Creating e book|4.7.-Creating-e-book]]
 
 ### [[☰|5.-Sphinx.md]] 5. Sphinx.md
-0. [[Workflow|5.1.-Workflow]]
+0. [[Get Started|5.1.-Get-Started]]
+0. [[Workflow|5.2.-Workflow]]
 
 ### [[☰|6.-Apps.md]] 6. Apps.md
 0. [[Lynx|6.1.-Lynx]]
