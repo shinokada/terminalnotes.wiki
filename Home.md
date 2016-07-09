@@ -20,6 +20,7 @@
 0. [[Kill a process|4.5.-Kill-a-process]]
 0. [[Clear terminal|4.6.-Clear-terminal]]
 0. [[Creating e book|4.7.-Creating-e-book]]
+0. [[Sed Insert A Line|4.8.-Sed-Insert-A-Line]]
 
 ### [[☰|5.-Sphinx.md]] 5. Sphinx.md
 0. [[Get Started|5.1.-Get-Started]]
